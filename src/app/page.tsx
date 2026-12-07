@@ -1,13 +1,21 @@
-import { Container } from "@/components/ui/container";
-import { siteConfig } from "@/config/site";
+import { About } from "@/components/sections/about";
+import { Community } from "@/components/sections/community";
+import { Contact } from "@/components/sections/contact";
+import { Education } from "@/components/sections/education";
+import { Experience } from "@/components/sections/experience";
+import { Hero } from "@/components/sections/hero";
+import { WorkSection } from "@/components/sections/work-section";
 
 export default function HomePage() {
   return (
-    <Container className="py-24">
-      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-        Hi, I&apos;m {siteConfig.name}.
-      </h1>
-      <p className="mt-4 max-w-xl text-lg text-foreground/70">{siteConfig.description}</p>
-    </Container>
+    <>
+      <Hero />
+      <About />
+      <Experience />
+      <Community />
+      <WorkSection />
+      <Education />
+      <Contact />
+    </>
   );
 }
